@@ -1,0 +1,1 @@
+Insert into PRJCTCMS.USERS (ID,NAME,EMAIL,EMAIL_VERIFIED_AT,PASSWORD,REMEMBER_TOKEN,CREATED_AT,UPDATED_AT) values (1,'Admin Cantik','admincantikkk@gmail.com',null,'$2y$12$Vdup67mVWLLSBLC1nfgdw.d7iD0froERaroIzRgnoYcUJn6sgIZym',null,to_timestamp('28-JUN-26 04.02.34.000000000 AM','DD-MON-RR HH.MI.SSXFF AM'),to_timestamp('28-JUN-26 04.02.34.000000000 AM','DD-MON-RR HH.MI.SSXFF AM'));
